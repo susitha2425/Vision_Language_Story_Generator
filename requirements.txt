@@ -1,0 +1,9 @@
+numpy==1.26.4
+torch
+torchvision
+transformers
+streamlit
+pillow
+wikipedia
+googletrans==4.0.0-rc1
+gtts
